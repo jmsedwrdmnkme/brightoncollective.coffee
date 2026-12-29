@@ -1,8 +1,8 @@
 {
-  "name": "Front End Boilerplate",
-  "shortName": "FEB",
-  "description": "Modern, optimised, minimal front end boilerplate; installed and kept up to date via PNPM.",
-  "url": "http://localhost:3000",
+  "name": "Brighton Coffee Collective",
+  "shortName": "BCC",
+  "description": "Brighton & Hove's speciality coffee community. Join our coffee tastings, education sessions, meetups and events, discover local cafés & coffee.",
+  "url": "https://brightoncollective.coffee",
   "developerName": "James Monk",
-  "developerURL": "https://github.com/jmsedwrdmnkme/front-end-boilerplate"
+  "developerURL": "https://github.com/jmsedwrdmnkme/brightoncollective.coffee"
 }
